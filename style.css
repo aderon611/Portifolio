@@ -236,7 +236,7 @@ section{
 .skill-box,
 .project-card,
 .contact-card {
-    background: white;
+    background: rgb(102, 179, 182);
     padding: 1.5rem;
     border-radius: 14px;
     box-shadow: 0 5px rgb(15,23,42,0.08);
@@ -304,14 +304,6 @@ section{
 .project-link{
     color: #0284c7;
     font-weight: bold;
-
-}
-
-/* CONTACT SECTION */
-
-.contact-wrapper{
-    max-width: 700px;
-    margin: 0 auto;
 
 }
 
